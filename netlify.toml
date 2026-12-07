@@ -1,0 +1,10 @@
+[build]
+  # Plain static HTML/CSS site: no build step, files are served from the repository root.
+  publish = "."
+  command = ""
+
+# The site has no index.html; comprendre.html is the home page.
+[[redirects]]
+  from = "/"
+  to = "/comprendre.html"
+  status = 200
